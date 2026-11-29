@@ -10,6 +10,10 @@ An adaptive, explainable contract drafting MVP with a **spatial (glass / depth) 
 - **Legal translator** — "What this means for you" / "What could go wrong"
 - **Negotiation copilot** — balanced / protective / mutual wording; nothing changes until you click "Use this wording"
 - **Review an existing contract** — paste/upload `.txt`, same analysis
+- **Key Terms card** — the deal in 30 seconds (fee, advance, due days, notice, ownership, forum), red when missing
+- **What-If simulator** — "client pays 45 days late", "contract ends at 40%", "client wants 5 more changes", calculated from the contract's own numbers
+- **Fairness meter** — who carries the duties, mutual vs one-sided wording
+- **Hindi explanations** and **voice input** (Chrome/Edge)
 - **Editable contract**, undo, **PDF + DOCX export**, saved contracts with **version history + compare**
 
 > Drafting aid only. Not legal advice. A qualified lawyer should review important agreements. Legal references are pointers, not a compliance guarantee.
